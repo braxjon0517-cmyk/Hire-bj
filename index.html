@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hire BJ — Helper for DC & Maryland</title>
+  <meta name="description" content="Hire a reliable 12-year-old helper for age-appropriate tasks in Washington, DC or Maryland. Parent-supervised, safety-first.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="container">
+    <h1>Hire BJ</h1>
+    <p class="tagline">Reliable help for simple, age-appropriate jobs in <strong>Washington, DC</strong> and <strong>Maryland</strong>.</p>
+    <p class="note">Parent-supervised. Safety-first. Fully transparent.</p>
+  </header>
+
+  <main class="container grid">
+    <section class="card" id="services">
+      <h2>Services</h2>
+      <p>Select what you need. All jobs are age-appropriate and performed with parent awareness.</p>
+      <ul class="service-list">
+        <li><label><input type="checkbox" name="service" value="Babysitting (mother's helper)"> Babysitting (mother's helper / parent at home)</label></li>
+        <li><label><input type="checkbox" name="service" value="Pet sitting & dog walking"> Pet sitting & dog walking</label></li>
+        <li><label><input type="checkbox" name="service" value="Yard work"> Yard work (raking, weeding, sweeping; no power tools)</label></li>
+        <li><label><input type="checkbox" name="service" value="Car/Bike wash"> Car/Bike wash</label></li>
+        <li><label><input type="checkbox" name="service" value="Tutoring/Homework help"> Tutoring / Homework help</label></li>
+        <li><label><input type="checkbox" name="service" value="Tech help"> Tech help (basic phone/computer setup)</label></li>
+        <li><label><input type="checkbox" name="service" value="Party helper"> Party helper (setup, games, cleanup)</label></li>
+        <li><label><input type="checkbox" name="service" value="Custom request"> Custom request (describe below)</label></li>
+      </ul>
+    </section>
+
+    <section class="card" id="request">
+      <h2>Request a Booking</h2>
+      <form id="hireForm">
+        <div class="field">
+          <label for="parentName">Your name (adult)</label>
+          <input id="parentName" name="parentName" type="text" required>
+        </div>
+        <div class="field two-col">
+          <div>
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required>
+          </div>
+          <div>
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" required>
+          </div>
+        </div>
+        <div class="field two-col">
+          <div>
+            <label for="location">Location</label>
+            <select id="location" name="location" required>
+              <option value="">Choose...</option>
+              <option>Washington, DC</option>
+              <option>Maryland — Montgomery County</option>
+              <option>Maryland — Prince George's County</option>
+              <option>Maryland — Other (near DC)</option>
+            </select>
+          </div>
+          <div>
+            <label for="date">Preferred date</label>
+            <input id="date" name="date" type="date" required>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="hours">Approximate hours (start/end)</label>
+          <input id="hours" name="hours" type="text" placeholder="e.g., 3–6 pm" required>
+        </div>
+
+        <div class="field">
+          <label for="rate">Budget/rate offer</label>
+          <input id="rate" name="rate" type="text" placeholder="$15/hour, $25/yard, etc." required>
+        </div>
+
+        <div class="field">
+          <label>Selected services</label>
+          <div id="selectedServices" class="chips"></div>
+        </div>
+
+        <div class="field">
+          <label for="details">Details / special instructions</label>
+          <textarea id="details" name="details" rows="5" placeholder="Tell us what you need, address/parking info, pet notes, materials provided, etc."></textarea>
+        </div>
+
+        <div class="field">
+          <label><input type="checkbox" id="consent" required> I confirm I am 18+ and this request is for age-appropriate, non-hazardous tasks. I agree to parent/guardian contact before any booking is confirmed.</label>
+        </div>
+
+        <div class="actions">
+          <button type="submit">Preview Message</button>
+          <a id="sendLink" class="button secondary" href="#" target="_blank" rel="noopener">Send Email</a>
+        </div>
+        <p class="hint">Email is used for initial contact only. No payment is collected on this site.</p>
+      </form>
+    </section>
+
+    <section class="card" id="about">
+      <h2>About</h2>
+      <p>Hi, I’m <strong>BJ</strong>, a responsible 12-year-old offering simple, safe help around the neighborhood. All jobs are accepted with my parent’s knowledge. I do not use power tools or handle hazardous materials. Safety comes first.</p>
+      <ul class="about-list">
+        <li>Coverage: Washington, DC and nearby Maryland.</li>
+        <li>Availability: after school and weekends; more hours during school breaks.</li>
+        <li>Parent/guardian will confirm each booking by phone or email.</li>
+      </ul>
+    </section>
+
+    <section class="card legal" id="legal">
+      <h2>Safety & Legal</h2>
+      <p>This site is for requesting casual, age-appropriate help like babysitting, pet sitting, tutoring, yard work without power equipment, and similar tasks performed for private households. Jobs that require formal employment or any hazardous work will be declined. Work will proceed only with a parent’s approval and presence when appropriate.</p>
+      <p class="small">Note: DC and Maryland have youth employment rules and hour limits. For formal employment, work permits generally apply for ages 14–17. Under federal law, most non‑agricultural employment under age 14 is restricted, with limited exceptions such as casual babysitting, newspaper delivery, acting/performing, or chores at a private home.</p>
+    </section>
+  </main>
+
+  <footer class="container">
+    <p class="small">© <span id="year"></span> BJ • Neighborhood Helper • DC & MD</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
